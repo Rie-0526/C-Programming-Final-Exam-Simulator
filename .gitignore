@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+progress.json
+progress.json.bak
+progress.json.tmp
+verify_tmp/
